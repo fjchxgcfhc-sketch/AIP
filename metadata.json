@@ -1,0 +1,6 @@
+{
+  "name": "AI Adult Photo Studio",
+  "description": "Black, purple, and gold AI fashion and portrait studio with photo generation, AI photo editing, 18+ safety checks, and private on-device gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

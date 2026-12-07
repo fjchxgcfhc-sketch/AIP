@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">AI Adult Photo Studio</string>
+    <string name="tab_generate">Generate</string>
+    <string name="tab_edit">Edit</string>
+    <string name="tab_gallery">Gallery</string>
+    <string name="badge_18_plus">18+ Verified</string>
+    <string name="age_gate_title">18+ Studio Verification</string>
+    <string name="age_gate_subtitle">Welcome to AI Adult Photo Studio. Please confirm age and studio safety rules before entering.</string>
+    <string name="age_check_label">I confirm that I am 18 years of age or older.</string>
+    <string name="safety_check_label">I agree to Studio Safety Rules: no minors, no underage imagery, no non-consensual intimate content, and no explicit/NSFW prompts.</string>
+    <string name="privacy_note">Privacy Guarantee: Uploaded photos stay on your device for local preview and direct editing only—no automatic background uploads.</string>
+    <string name="enter_studio_cta">Enter Photo Studio</string>
+    <string name="prompt_label">Creative Direction Prompt</string>
+    <string name="prompt_placeholder">Describe lighting, mood, framing, or fashion details...</string>
+    <string name="generate_cta">Generate Studio Photo</string>
+    <string name="apply_edit_cta">Apply AI Edit</string>
+    <string name="pick_photo_cta">Select Device Photo</string>
+    <string name="save_to_gallery">Save to Gallery</string>
+    <string name="saved_to_gallery">Saved</string>
+    <string name="download_image">Download</string>
+    <string name="send_to_edit">Edit This</string>
+    <string name="clear_gallery">Clear All</string>
+</resources>
