@@ -208,6 +208,11 @@ class StudioAiService {
         } catch (e: ServerException) {
             Log.e(TAG, "Server exception from Firebase AI", e)
             val msg = e.message.orEmpty().lowercase()
+            if ("403" in msg || "app check" in msg || "appcheck" in msg || "attestation" in msg) {
+                throw IllegalStateException(
+                    "App Check rejected the request (403). Verify Firebase App Check is provisioned for com.aiadult.photostudio or register your device debug token in Firebase Console → App Check."
+                )
+            }
             if ("safety" in msg || "blocked" in msg || "policy" in msg || "prohibited" in msg) {
                 throw IllegalStateException(
                     "This style is not available due to content policy. Try a different prompt."
@@ -216,6 +221,12 @@ class StudioAiService {
             throw IllegalStateException(e.localizedMessage ?: "Studio AI service returned an error.")
         } catch (e: Exception) {
             Log.e(TAG, "Unexpected AI image failure", e)
+            val msg = e.message.orEmpty().lowercase()
+            if ("403" in msg || "app check" in msg || "appcheck" in msg) {
+                throw IllegalStateException(
+                    "App Check rejected the request (403). Register your device debug token in Firebase Console → App Check if running a sideloaded debug APK."
+                )
+            }
             throw IllegalStateException(e.localizedMessage ?: "Image request failed.")
         }
     }
